@@ -92,7 +92,7 @@ PARTS = [
     ]),
 ]
 
-BANNED = ["사다리", "관통", "칸", "완벽", "무조건", "수포자", "통포자"]   # 지침서 5.3 금지 표현 (유니코드로 적음)
+BANNED = ["\uc0ac\ub2e4\ub9ac", "\uad00\ud1b5", "\uce78", "\uc644\ubcbd", "\ubb34\uc870\uac74", "\uc218\ud3ec\uc790", "\ud1b5\ud3ec\uc790"]   # 지침서 5.3 금지 표현 (유니코드로 적음)
 def check():
     n, bad = 0, []
     for t, _, ls in PARTS:
